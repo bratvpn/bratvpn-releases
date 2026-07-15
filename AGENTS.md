@@ -20,7 +20,8 @@
   or ongoing data loss. Before using the exception, state the incident and why
   the PR path is too slow, keep the emergency push minimal, verify recovery,
   and immediately create a reconciliation PR and incident record.
-- A task-branch push performed by the `ship-pr` workflow is allowed and is not
+- A task-branch push performed by the installed skill or the equivalent
+  fallback ShipPR flow is allowed and is not
   a manual push under this rule. Do not treat that branch push as completed
   delivery; ShipPR must continue through review, CI, merge, rollout, and health.
 - Release tags and binary artifacts are covered by this rule. Publish them only
