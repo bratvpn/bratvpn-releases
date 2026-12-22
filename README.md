@@ -1,28 +1,33 @@
 # BratVPN Releases
 
-Official desktop release binaries for [BratVPN](https://brat-vpn.com).
+Official macOS, Windows and Android release files for [BratVPN](https://bratvpn.app).
 
-This repository hosts only release artifacts (installers, DMGs). It contains no source code.
+This repository hosts only release artifacts (installers, DMGs, APKs). It contains no source code.
 
 ## Downloads
 
-Get the latest builds from the [Releases page](https://github.com/bratvpn/bratvpn-releases/releases/latest), or use the stable filename URL that always resolves to the latest release:
+- **macOS**: [download BratVPN.dmg](https://github.com/bratvpn/bratvpn-releases/releases/latest/download/BratVPN.dmg) (macOS 14 Sonoma and later)
+- **Windows**: open the [Windows releases](https://github.com/bratvpn/bratvpn-releases/releases?q=windows&expanded=true) and download `BratVPN-Setup.exe` from the newest one (Windows 10 and later)
+- **Android**: open the [Android releases](https://github.com/bratvpn/bratvpn-releases/releases?q=android&expanded=true) and download `BratVPN.apk` from the newest one (Android 8.0 and later)
+- **Linux**: coming soon
 
-- **macOS** — [BratVPN.dmg](https://github.com/bratvpn/bratvpn-releases/releases/latest/download/BratVPN.dmg) (macOS 13 Ventura and later)
-- **Windows** — coming soon
-- **Linux** — coming soon
-
-For mobile, install from the [App Store](https://apps.apple.com/us/app/bratvpn/id6759875957) or [Google Play](https://play.google.com/store/apps/details?id=com.obscura.bratvpn).
+You can also install from [bratvpn.app/downloads](https://bratvpn.app/downloads/), the [App Store](https://apps.apple.com/us/app/bratvpn/id6759875957) or [Google Play](https://play.google.com/store/apps/details?id=com.obscura.bratvpn).
 
 ## Verifying downloads
 
-Each release lists SHA-256 checksums in the release notes. After downloading, verify with:
+GitHub shows a SHA-256 checksum next to each file in a release's **Assets** list. Compare it with the checksum of the file you downloaded.
+
+macOS, in Terminal:
 
 ```bash
 shasum -a 256 BratVPN.dmg
 ```
 
-Compare the output against the value in the corresponding release notes.
+Windows, in PowerShell:
+
+```powershell
+Get-FileHash .\BratVPN-Setup.exe -Algorithm SHA256
+```
 
 ## Auto-updates
 
@@ -30,10 +35,10 @@ Both desktop apps check for new versions on launch and offer to install them aut
 
 ## Support
 
-- Website: https://brat-vpn.com
-- Email: support@brat-vpn.com
-- Privacy: https://brat-vpn.com/legal/privacy-policy
-- Terms: https://brat-vpn.com/legal/terms-of-service
+- Website: https://bratvpn.app
+- Email: support@bratvpn.app
+- Privacy: https://bratvpn.app/legal/privacy-policy/
+- Terms: https://bratvpn.app/legal/terms-of-service/
 
 ---
 
